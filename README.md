@@ -19,8 +19,6 @@ The patch tells the game to ignore that unknown device, so your real controller 
 
 That's it. To undo it: `Uninstall.bat`, or *Verify integrity of game files* in Steam. Run `Install.bat` again after each game update.
 
-💡 **Try this first:** start the game, and only then turn on the controller. In our tests the bug didn't show up that way.
-
 ## Don't trust my files?
 
 Fair enough. You don't need to download anything: give your AI (Claude, ChatGPT, whichever you use on your PC) the link to this repo and ask something like:

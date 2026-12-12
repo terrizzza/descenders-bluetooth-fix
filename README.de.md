@@ -19,8 +19,6 @@ Der Patch sagt dem Spiel, dass es dieses unbekannte Gerät ignorieren soll. So v
 
 Fertig. Rückgängig machen: `Uninstall.bat`, oder in Steam *Dateien auf Fehler überprüfen*. Nach jedem Spiel-Update `Install.bat` erneut ausführen.
 
-💡 **Probier zuerst das:** Starte das Spiel und schalte erst danach den Controller ein. In unseren Tests trat der Bug so nicht auf.
-
 ## Du traust meinen Dateien nicht?
 
 Verständlich. Du musst nichts herunterladen: Gib deiner KI (Claude, ChatGPT, was du am PC nutzt) den Link zu diesem Repo und frag etwa:

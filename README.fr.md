@@ -19,8 +19,6 @@ Le correctif dit au jeu d'ignorer ce périphérique inconnu, donc votre vraie ma
 
 C'est tout. Pour l'enlever : `Uninstall.bat`, ou *Vérifier l'intégrité des fichiers du jeu* dans Steam. Relancez `Install.bat` après chaque mise à jour du jeu.
 
-💡 **Essayez d'abord ceci :** lancez le jeu, puis allumez la manette. Dans nos tests, le bug n'est pas apparu comme ça.
-
 ## Vous ne faites pas confiance à mes fichiers ?
 
 C'est normal. Pas besoin de télécharger quoi que ce soit : donnez le lien de ce dépôt à votre IA (Claude, ChatGPT, celle que vous utilisez sur votre PC) et demandez-lui quelque chose comme :

@@ -19,8 +19,6 @@ La patch dice al gioco di ignorare quel dispositivo sconosciuto, così il tuo co
 
 Fatto. Per toglierla: `Uninstall.bat`, oppure *Verifica integrità dei file di gioco* su Steam. Riesegui `Install.bat` dopo ogni aggiornamento del gioco.
 
-💡 **Prova prima questo:** avvia il gioco e accendi il controller dopo. Nei nostri test, così il bug non si è presentato.
-
 ## Non ti fidi dei miei file?
 
 Giusto. Non devi scaricare niente: dai il link di questo repository alla tua IA (Claude, ChatGPT, quella che usi sul PC) e chiedile qualcosa come:

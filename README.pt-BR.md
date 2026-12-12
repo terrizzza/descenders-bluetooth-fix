@@ -19,8 +19,6 @@ O patch diz ao jogo para ignorar esse dispositivo desconhecido, então seu contr
 
 Pronto. Para desfazer: `Uninstall.bat`, ou *Verificar integridade dos arquivos* na Steam. Rode `Install.bat` de novo após cada atualização do jogo.
 
-💡 **Tente isto antes:** abra o jogo e só depois ligue o controle. Nos nossos testes, assim o bug não apareceu.
-
 ## Não confia nos meus arquivos?
 
 Justo. Você não precisa baixar nada: passe o link deste repositório para a sua IA (Claude, ChatGPT, a que você usa no PC) e peça algo assim:

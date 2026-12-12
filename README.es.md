@@ -19,8 +19,6 @@ El parche le dice al juego que ignore ese dispositivo desconocido, así que tu m
 
 Listo. Para quitarlo: `Uninstall.bat`, o *Verificar integridad de los archivos* en Steam. Vuelve a ejecutar `Install.bat` después de cada actualización del juego.
 
-💡 **Prueba esto antes:** abre el juego y enciende el mando después. En nuestras pruebas, así el fallo no apareció.
-
 ## ¿No te fías de mis archivos?
 
 Normal. No hace falta que descargues nada: pásale el enlace de este repositorio a tu IA (Claude, ChatGPT, la que uses en tu PC) y pídele algo así:
