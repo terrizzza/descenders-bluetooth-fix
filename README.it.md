@@ -43,7 +43,7 @@ E se hai una stampante 3D o un monopattino Xiaomi/Ninebot, dai un'occhiata a **P
 
 <p>
 <a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk su App Store e Google Play" width="100%"></a>
-<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
+<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="50%"></a><a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="50%"></a>
 </p>
 
 ---
