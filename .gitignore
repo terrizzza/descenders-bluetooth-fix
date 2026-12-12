@@ -1,0 +1,7 @@
+# Game files must never be committed
+*.dll
+*.exe
+*.original
+output_log.txt
+input_probe.log
+.DS_Store
