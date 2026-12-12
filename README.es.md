@@ -39,6 +39,8 @@ Toda la explicación técnica está en [docs](docs), pensada para que una IA (o 
 
 Si quieres apoyarme, descarga mi juego para móvil **Pocket Dunk** (gratis) y déjale una valoración. Me ayuda muchísimo 🙏
 
+Y si tienes una impresora 3D o un patinete Xiaomi/Ninebot, échale un ojo a **Printer Tools** y **Scooter Tools**. No son mías, pero las recomiendo.
+
 <p>
 <a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk en App Store y Google Play" width="100%"></a>
 <a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>

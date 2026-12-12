@@ -39,6 +39,8 @@
 
 如果你想支持我，请下载我的手机游戏 **Pocket Dunk**（免费）并给它打个分。这对我帮助很大 🙏
 
+如果你有 3D 打印机或小米/九号滑板车，也可以看看 **Printer Tools** 和 **Scooter Tools**。它们不是我开发的，但我很推荐。
+
 <p>
 <a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk，App Store 和 Google Play 下载" width="100%"></a>
 <a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
