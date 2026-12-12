@@ -39,7 +39,10 @@ Tutta la spiegazione tecnica è in [docs](docs), scritta perché un'IA (o tu) po
 
 Se vuoi supportarmi, scarica il mio gioco per smartphone **Pocket Dunk** (gratis) e lasciagli una recensione. Mi aiuta tantissimo 🙏
 
-[![Pocket Dunk su App Store e Google Play](assets/pocket-dunk.png)](https://pocketdunk.terrizzza.com)
+<p>
+<a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk su App Store e Google Play" width="100%"></a>
+<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
+</p>
 
 ---
 

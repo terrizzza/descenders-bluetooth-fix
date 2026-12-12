@@ -39,7 +39,10 @@ Die ganze technische Erklärung steht in [docs](docs), so geschrieben, dass eine
 
 Wenn du mich unterstützen willst, lade mein Handyspiel **Pocket Dunk** (kostenlos) herunter und gib ihm eine Bewertung. Das hilft mir sehr 🙏
 
-[![Pocket Dunk im App Store und bei Google Play](assets/pocket-dunk.png)](https://pocketdunk.terrizzza.com)
+<p>
+<a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk im App Store und bei Google Play" width="100%"></a>
+<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
+</p>
 
 ---
 

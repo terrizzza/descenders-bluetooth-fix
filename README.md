@@ -39,7 +39,10 @@ All the technical detail is in [docs](docs), written so an AI (or you) can check
 
 If you'd like to support me, download my mobile game **Pocket Dunk** (free) and leave it a rating. It helps me a lot 🙏
 
-[![Pocket Dunk on the App Store and Google Play](assets/pocket-dunk.png)](https://pocketdunk.terrizzza.com)
+<p>
+<a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk on the App Store and Google Play" width="100%"></a>
+<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
+</p>
 
 ---
 

@@ -39,7 +39,10 @@
 
 Если хотите поддержать меня, скачайте мою мобильную игру **Pocket Dunk** (бесплатно) и поставьте ей оценку. Это очень помогает 🙏
 
-[![Pocket Dunk в App Store и Google Play](assets/pocket-dunk.png)](https://pocketdunk.terrizzza.com)
+<p>
+<a href="https://pocketdunk.terrizzza.com"><img src="assets/pocket-dunk.png" alt="Pocket Dunk в App Store и Google Play" width="100%"></a>
+<a href="https://printertools.app"><img src="assets/printer-tools.png" alt="Printer Tools" width="49.5%"></a> <a href="https://scootertools.app"><img src="assets/scooter-tools.png" alt="Scooter Tools" width="49.5%"></a>
+</p>
 
 ---
 
