@@ -1,8 +1,10 @@
+[Read in English](README.md) · [Leer en español](README.es.md) · [Ler em português](README.pt-BR.md) · [Lire en français](README.fr.md) · [Auf Deutsch lesen](README.de.md) · [Leggi in italiano](README.it.md) · [Читать на русском](README.ru.md) · [阅读简体中文版](README.zh-CN.md)
+
 ![Descenders FIX: congelación del mando Xbox por Bluetooth. Arreglo no oficial de la comunidad.](assets/banner.png)
 
 # Descenders: arreglo de la congelación del mando Xbox por Bluetooth
 
-Arreglo no oficial y de código abierto para la entrada del mando que se congela durante varios segundos en **Descenders** (Windows, Steam) cuando un mando Xbox va por Bluetooth. [Read in English](README.md).
+Arreglo no oficial y de código abierto para la entrada del mando que se congela durante varios segundos en **Descenders** (Windows, Steam) cuando un mando Xbox va por Bluetooth.
 
 > **Estado: arreglo funcional, con pocas pruebas.** Se ha validado en una sesión de unos 3 minutos, en un PC y con un mando, en la condición que antes fallaba. Se agradecen más resultados. La tabla completa de lo demostrado está en el [README en inglés](README.md#evidence-and-status).
 

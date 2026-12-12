@@ -1,8 +1,10 @@
+[Read in English](README.md) · [Leer en español](README.es.md) · [Ler em português](README.pt-BR.md) · [Lire en français](README.fr.md) · [Auf Deutsch lesen](README.de.md) · [Leggi in italiano](README.it.md) · [Читать на русском](README.ru.md) · [阅读简体中文版](README.zh-CN.md)
+
 ![Descenders FIX: Bluetooth Xbox controller input freeze. Unofficial community fix.](assets/banner.png)
 
 # Descenders: Bluetooth Xbox controller input freeze fix
 
-Unofficial, open-source fix for controller input freezing for several seconds in **Descenders** (Windows, Steam) when an Xbox controller is connected over Bluetooth. [Leer en español](README.es.md).
+Unofficial, open-source fix for controller input freezing for several seconds in **Descenders** (Windows, Steam) when an Xbox controller is connected over Bluetooth.
 
 > **Status: working fix, limited testing.** Validated in one session of about 3 minutes, on one PC and one controller, in the condition that used to fail. More reports are welcome. See [Evidence and status](#evidence-and-status).
 
